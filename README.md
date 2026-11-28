@@ -10,7 +10,10 @@
 
 <br>
 
-<a href="https://stackoverflow.com/users/18087636/%e5%b1%b1%e6%b2%b3%e4%bb%a5%e6%97%a0%e6%81%99"><img src="assets/stackexchange-flair.png" width="208" height="58" alt="Stack Overflow: 山河以无恙" title="Stack Overflow: 山河以无恙"></a>
+<a href="https://stackexchange.com/users/26585236/%e5%b1%b1%e6%b2%b3%e4%bb%a5%e6%97%a0%e6%81%99"><img src="assets/stackexchange-flair.png" width="208" height="58" alt="Stack Exchange: 山河以无恙"></a>
+
+![Stack Overflow](https://img.shields.io/stackexchange/stackoverflow/r/20209252)
+![Unix & Linux](https://img.shields.io/stackexchange/unix/r/544800)
 
 </div>
 
