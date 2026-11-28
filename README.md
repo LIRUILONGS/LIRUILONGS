@@ -10,7 +10,7 @@
 
 <br>
 
-<a href="https://stackexchange.com/users/26585236/%e5%b1%b1%e6%b2%b3%e4%bb%a5%e6%97%a0%e6%81%99"><img src="https://stackexchange.com/users/flair/26585236.png" width="208" height="58" alt="profile for 山河以无恙 on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="profile for 山河以无恙 on Stack Exchange, a network of free, community-driven Q&amp;A sites" /></a>
+<a href="https://stackoverflow.com/users/18087636/%e5%b1%b1%e6%b2%b3%e4%bb%a5%e6%97%a0%e6%81%99"><img src="assets/stackexchange-flair.png" width="208" height="58" alt="Stack Overflow: 山河以无恙" title="Stack Overflow: 山河以无恙"></a>
 
 </div>
 
