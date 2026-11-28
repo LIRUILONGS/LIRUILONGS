@@ -22,15 +22,20 @@
 
 ## Star 较多的几个
 
-早几年写的，方向偏应用与视觉。
+早几年写的，按 Star 排。方向偏应用与视觉。
 
 | 项目 | 是什么 | Star |
 |---|---|---|
 | **[hros](https://github.com/LIRUILONGS/hros)** | 本科毕设做的 HR 系统，在「微人事」基础上扩展了考勤、奖惩、培训、工资账套与统计图表，Spring Security 做 RBAC 动态权限。论文、答辩稿、部署包和 SQL 都在库里。 | [![](https://img.shields.io/github/stars/LIRUILONGS/hros?style=flat-square)](https://github.com/LIRUILONGS/hros/stargazers) |
-| **[mtcnn_demo](https://github.com/LIRUILONGS/mtcnn_demo)** | 人脸数据集筛选服务：MTCNN 检出人脸，Hopenet 给姿态欧拉角，拉普拉斯方差判模糊，按阈值挑出合格的训练样本；有 HTTP 与 Redis 队列两种版本。 | [![](https://img.shields.io/github/stars/LIRUILONGS/mtcnn_demo?style=flat-square)](https://github.com/LIRUILONGS/mtcnn_demo/stargazers) |
-| **[demo](https://github.com/LIRUILONGS/demo)** | 轻量前后端分离的网页版聊天 Demo（Spring Boot + WebSocket + Vue）。 | [![](https://img.shields.io/github/stars/LIRUILONGS/demo?style=flat-square)](https://github.com/LIRUILONGS/demo/stargazers) |
-| **[Head-posture-detection](https://github.com/LIRUILONGS/Head-posture-detection-dlib-opencv-)** | 用 dlib + OpenCV 做头部姿态检测的 Demo。 | [![](https://img.shields.io/github/stars/LIRUILONGS/Head-posture-detection-dlib-opencv-?style=flat-square)](https://github.com/LIRUILONGS/Head-posture-detection-dlib-opencv-/stargazers) |
+| **[HROS-UI](https://github.com/LIRUILONGS/HROS-UI)** | hros 的前端，Vue + Element 的 MVVM 实现，与后端完全分离。 | [![](https://img.shields.io/github/stars/LIRUILONGS/HROS-UI?style=flat-square)](https://github.com/LIRUILONGS/HROS-UI/stargazers) |
+| **[adaface](https://github.com/LIRUILONGS/adaface)** | 把 AdaFace 包成服务，用来提取人脸特征向量。 | [![](https://img.shields.io/github/stars/LIRUILONGS/adaface?style=flat-square)](https://github.com/LIRUILONGS/adaface/stargazers) |
 | **[Wav2Lip-GFPGAN_Python_Demo](https://github.com/LIRUILONGS/Wav2Lip-GFPGAN_Python_Demo)** | 高质量唇形同步 Demo（基于上游开源项目，非原创）。 | [![](https://img.shields.io/github/stars/LIRUILONGS/Wav2Lip-GFPGAN_Python_Demo?style=flat-square)](https://github.com/LIRUILONGS/Wav2Lip-GFPGAN_Python_Demo/stargazers) |
+| **[mtcnn_demo](https://github.com/LIRUILONGS/mtcnn_demo)** | 人脸数据集筛选服务：MTCNN 检出人脸，Hopenet 给姿态欧拉角，拉普拉斯方差判模糊，按阈值挑出合格的训练样本；有 HTTP 与 Redis 队列两种版本。 | [![](https://img.shields.io/github/stars/LIRUILONGS/mtcnn_demo?style=flat-square)](https://github.com/LIRUILONGS/mtcnn_demo/stargazers) |
+| **[demo](https://github.com/LIRUILONGS/demo)** | 轻量前后端分离的网页版聊天 Demo（Spring Boot + WebSocket + Vue，前端见 [Demo_UI](https://github.com/LIRUILONGS/Demo_UI)）。 | [![](https://img.shields.io/github/stars/LIRUILONGS/demo?style=flat-square)](https://github.com/LIRUILONGS/demo/stargazers) |
+| **[Head-posture-detection](https://github.com/LIRUILONGS/Head-posture-detection-dlib-opencv-)** | 用 dlib + OpenCV 做头部姿态检测的 Demo。 | [![](https://img.shields.io/github/stars/LIRUILONGS/Head-posture-detection-dlib-opencv-?style=flat-square)](https://github.com/LIRUILONGS/Head-posture-detection-dlib-opencv-/stargazers) |
+| **[SSM-Vue-](https://github.com/LIRUILONGS/SSM-Vue-)** | SSM（Spring + SpringMVC + MyBatis）配 Vue 的前后端分离 Demo。 | [![](https://img.shields.io/github/stars/LIRUILONGS/SSM-Vue-?style=flat-square)](https://github.com/LIRUILONGS/SSM-Vue-/stargazers) |
+| **[rtsp2hls-M3U8](https://github.com/LIRUILONGS/rtsp2hls-M3U8)** | 摄像头 RTSP 用 FFmpeg 转 HLS，生成 m3u8 推到 nginx 给前端播放。 | [![](https://img.shields.io/github/stars/LIRUILONGS/rtsp2hls-M3U8?style=flat-square)](https://github.com/LIRUILONGS/rtsp2hls-M3U8/stargazers) |
+| **[Hikvision-sdk-Integration](https://github.com/LIRUILONGS/Hikvision-sdk-Integration)** | 调海康 SDK 远程改摄像头配置，定时抓图并通过 FTP 回传。 | [![](https://img.shields.io/github/stars/LIRUILONGS/Hikvision-sdk-Integration?style=flat-square)](https://github.com/LIRUILONGS/Hikvision-sdk-Integration/stargazers) |
 
 ## 在写什么
 
