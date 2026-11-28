@@ -34,8 +34,6 @@
 | **[demo](https://github.com/LIRUILONGS/demo)** | 轻量前后端分离的网页版聊天 Demo（Spring Boot + WebSocket + Vue，前端见 [Demo_UI](https://github.com/LIRUILONGS/Demo_UI)）。 | [![](https://img.shields.io/github/stars/LIRUILONGS/demo?style=flat-square)](https://github.com/LIRUILONGS/demo/stargazers) |
 | **[Head-posture-detection](https://github.com/LIRUILONGS/Head-posture-detection-dlib-opencv-)** | 用 dlib + OpenCV 做头部姿态检测的 Demo。 | [![](https://img.shields.io/github/stars/LIRUILONGS/Head-posture-detection-dlib-opencv-?style=flat-square)](https://github.com/LIRUILONGS/Head-posture-detection-dlib-opencv-/stargazers) |
 | **[SSM-Vue-](https://github.com/LIRUILONGS/SSM-Vue-)** | SSM（Spring + SpringMVC + MyBatis）配 Vue 的前后端分离 Demo。 | [![](https://img.shields.io/github/stars/LIRUILONGS/SSM-Vue-?style=flat-square)](https://github.com/LIRUILONGS/SSM-Vue-/stargazers) |
-| **[rtsp2hls-M3U8](https://github.com/LIRUILONGS/rtsp2hls-M3U8)** | 摄像头 RTSP 用 FFmpeg 转 HLS，生成 m3u8 推到 nginx 给前端播放。 | [![](https://img.shields.io/github/stars/LIRUILONGS/rtsp2hls-M3U8?style=flat-square)](https://github.com/LIRUILONGS/rtsp2hls-M3U8/stargazers) |
-| **[Hikvision-sdk-Integration](https://github.com/LIRUILONGS/Hikvision-sdk-Integration)** | 调海康 SDK 远程改摄像头配置，定时抓图并通过 FTP 回传。 | [![](https://img.shields.io/github/stars/LIRUILONGS/Hikvision-sdk-Integration?style=flat-square)](https://github.com/LIRUILONGS/Hikvision-sdk-Integration/stargazers) |
 
 ## 在写什么
 
